@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Cars Dealership</title>
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Navigation bar (Contact Us is active) -->
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: darkturquoise; height: 1in;">
+        <div class="container-fluid">
+            <h2 style="padding-right: 5%;">Dealerships</h2>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a>
+                    </li>
+                </ul>
+                <span class="navbar-text">
+                    <div class="loginlink">
+                        <a class="nav-link" href="/login">Login</a>
+                        <a class="nav-link" href="/register">Register</a>
+                    </div>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Us content -->
+    <div class="container" style="margin-top: 40px;">
+        <div class="card" style="padding: 20px;">
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="/static/contactus.png" alt="Contact Us" style="width: 100%;">
+                </div>
+                <div class="col-md-7">
+                    <h1 class="card-title">Contact Us</h1>
+                    <p class="card-text" style="font-size: larger;">
+                        We would love to hear from you. Reach out to us using any of the options below.
+                    </p>
+                    <h5>Customer Service</h5>
+                    <p>Email: support@bestcars.com</p>
+                    <h5>Phone</h5>
+                    <p>+1 (312) 555-0198</p>
+                    <h5>National Advertising Team</h5>
+                    <p>Email: advertising@bestcars.com</p>
+                    <h5>Public Relations Team</h5>
+                    <p>Email: pr@bestcars.com</p>
+                    <h5>Head Office Address</h5>
+                    <p>350 West Ohio Street, Chicago, IL 60654, USA</p>
+                    <h5>Working Hours</h5>
+                    <p>Sunday to Thursday, 9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
